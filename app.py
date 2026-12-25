@@ -4,6 +4,9 @@ import predictor as pl
 
 st.set_page_config(page_title='PL Match Predictor')
 
+with open('style.css') as f:
+    st.markdown(f'<style>{f.read()}</style>', unsafe_allow_html=True)
+
 
 @st.cache_resource
 def get_model():
@@ -42,8 +45,8 @@ try:
 except Exception as e:
     latest, crests, ok = get_latest_csv_only(), {}, False
     message = f'API not reachable right now, using the CSV only (no badges). Try again later. ({type(e).__name__})'
-if message:
-    (st.sidebar.success if ok else st.sidebar.warning)(message)
+if message and not ok:
+    st.sidebar.warning(message)
 elif not api_key:
     st.sidebar.warning('No API key set: using the CSV data only.')
 

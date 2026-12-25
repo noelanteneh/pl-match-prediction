@@ -1,0 +1,17 @@
+/* mown-grass stripes */
+.stApp {
+    background: repeating-linear-gradient(90deg, #0f3d2a 0 90px, #124731 90px 180px);
+}
+[data-testid="stHeader"] { background: transparent; }
+[data-testid="stSidebar"] { background: #0a2b1e; }
+
+h1 {
+    text-align: center;
+    border-bottom: 3px solid white;
+}
+
+.stButton button {
+    width: 100%;
+    color: #10261c;
+    font-weight: bold;
+}

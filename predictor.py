@@ -10,6 +10,7 @@ API_URL = 'https://api.football-data.org/v4/competitions/PL/matches?status=FINIS
 
 
 NAME_MAP = {
+    'Coventry City FC': 'Coventry',
     'Manchester City FC': 'Man City',
     'Manchester United FC': 'Man United',
     'Tottenham Hotspur FC': 'Tottenham',
